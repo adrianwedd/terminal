@@ -1,14 +1,14 @@
 {
-"generatedAt": "2026-05-08T18:27:50Z",
+"generatedAt": "2026-05-08T21:21:46Z",
 "location": "Grove (Cygnet Area)",
 "coordinates": "-43.1647,147.0584",
 "currentConditions": {
-  "temperature": "5.1",
-  "apparentTemperature": "2.8",
+  "temperature": "3.9",
+  "apparentTemperature": "1.2",
   "humidity": "98",
-  "windDirection": "E",
-  "windSpeed": "6",
-  "windGust": "7",
+  "windDirection": "NE",
+  "windSpeed": "7",
+  "windGust": "9",
   "pressure": "N/A",
   "rainfall": "0.0",
   "conditions": "-",
@@ -16,15 +16,15 @@
   "comfort": "Cold ❄️"
 },
 "analytics": {
-  "weatherQuality": "moderate",
+  "weatherQuality": "challenging",
   "dataSource": "Australian Bureau of Meteorology",
-  "observationTime": "20260508180000",
+  "observationTime": "20260508210000",
   "systemVersion": "v2.0",
   "updateFrequency": "Every 3 hours",
   "automationLevel": "Fully Automated"
 },
 "visualizations": {
-  "temperatureBar": "█░░░░░░░░░",
+  "temperatureBar": "█░░░░░░░░░░",
   "humidityBar": "█████████░",
   "windBar": "█░░░░░░░░░"
 },
